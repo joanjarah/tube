@@ -1,0 +1,6 @@
+{
+  "name": "JoanjarahTube",
+  "description": "A simple, fast, and ad-free YouTube video downloader with a modern dark theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
